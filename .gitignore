@@ -16,5 +16,4 @@ dist/*
 !logs/.gitkeep
 !downloads/incomplete/.gitkeep
 !downloads/completed/.gitkeep
-!dist/UCtorrent.exe
 
